@@ -1,0 +1,13 @@
+VCD info: dumpfile tb_risc8_uart.vcd opened for output.
+[993000] uart_tx -> 0x4f 'O'
+[1863000] uart_tx -> 0x4b 'K'
+[2718000] uart_tx -> 0x21 '!'
+[3588000] uart_tx -> 0x0d '.'
+[4458000] uart_tx -> 0x0a '.'
+[6648000] uart_tx -> 0x41 'A'
+[8210000] CHECK OK: rx_framing_err asserted & bad frame dropped
+[9978000] uart_tx -> 0x7a 'z'
+[10610000] CHECK OK: rx_framing_err auto-cleared on RX read
+[12438000] uart_tx -> 0x07 '.'
+TEST PASSED
+tb/tb_risc8_uart.v:227: $finish called at 13010000 (1ps)

@@ -1,0 +1,14 @@
+JITTER period 1 = 5.402 ns
+JITTER period 2 = 4.896 ns
+JITTER period 3 = 4.740 ns
+JITTER period 4 = 4.546 ns
+JITTER period 5 = 4.650 ns
+JITTER period 6 = 4.444 ns
+JITTER period 7 = 4.658 ns
+JITTER period 8 = 4.873 ns
+JITTER period 9 = 5.126 ns
+JITTER period 10 = 4.584 ns
+JITTER period 11 = 4.563 ns
+JITTER period 12 = 5.132 ns
+JITTER summary: 2599 periods, shortest 4.409 ns, longest 5.596 ns (ideal 5.000)
+TEST PASSED

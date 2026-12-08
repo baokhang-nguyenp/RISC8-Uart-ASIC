@@ -1,0 +1,24 @@
+
+=== 1. Baseline: our SDC (uncertainty 0.25 ns) ===
+uncertainty 0.25 (SDC)     setup WNS   0.580  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET
+
+=== 2. Add jitter to SETUP checks (period 5 ns) ===
+setup uncertainty 0.00     setup WNS   0.830  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET
+setup uncertainty 0.25     setup WNS   0.580  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET
+setup uncertainty 0.50     setup WNS   0.330  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET
+setup uncertainty 0.75     setup WNS   0.080  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET
+setup uncertainty 1.00     setup WNS  -0.170  TNS  -14.931 | hold WNS   0.115  TNS    0.000 | VIOLATED
+setup uncertainty 1.25     setup WNS  -0.420  TNS  -69.856 | hold WNS   0.115  TNS    0.000 | VIOLATED
+setup uncertainty 1.50     setup WNS  -0.670  TNS -157.296 | hold WNS   0.115  TNS    0.000 | VIOLATED
+setup uncertainty 2.00     setup WNS  -1.170  TNS -412.802 | hold WNS   0.115  TNS    0.000 | VIOLATED
+
+=== 3. Add uncertainty to HOLD checks ===
+hold uncertainty 0.00      setup WNS   0.580  TNS    0.000 | hold WNS   0.365  TNS    0.000 | MET
+hold uncertainty 0.10      setup WNS   0.580  TNS    0.000 | hold WNS   0.265  TNS    0.000 | MET
+hold uncertainty 0.25      setup WNS   0.580  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET
+hold uncertainty 0.35      setup WNS   0.580  TNS    0.000 | hold WNS   0.015  TNS    0.000 | MET
+hold uncertainty 0.40      setup WNS   0.580  TNS    0.000 | hold WNS  -0.035  TNS   -0.035 | VIOLATED
+hold uncertainty 0.50      setup WNS   0.580  TNS    0.000 | hold WNS  -0.135  TNS   -0.795 | VIOLATED
+
+=== 4. Remove the extra jitter: back to the SDC value ===
+uncertainty 0.25 (SDC)     setup WNS   0.580  TNS    0.000 | hold WNS   0.115  TNS    0.000 | MET

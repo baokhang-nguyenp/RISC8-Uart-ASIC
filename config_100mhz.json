@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "risc8_uart_top",
+  "VERILOG_FILES": "dir::src/*.v",
+  "VERILOG_DEFINES": ["CLK_100MHZ"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "PNR_SDC_FILE": "dir::constraints/risc8_uart_100mhz.sdc",
+  "SIGNOFF_SDC_FILE": "dir::constraints/risc8_uart_100mhz.sdc",
+  "FP_CORE_UTIL": 50,
+  "SYNTH_STRATEGY": "DELAY 4",
+  "PL_RESIZER_SETUP_SLACK_MARGIN": 5.5,
+  "GRT_RESIZER_SETUP_SLACK_MARGIN": 5.5,
+  "PDN_VOFFSET": 5,
+  "PDN_HOFFSET": 5,
+  "PDN_VWIDTH": 2,
+  "PDN_HWIDTH": 2,
+  "PDN_VPITCH": 30,
+  "PDN_HPITCH": 30,
+  "PDN_SKIPTRIM": true,
+  "CTS_SINK_CLUSTERING_SIZE": 10,
+  "RUN_POST_GRT_DESIGN_REPAIR": true
+}

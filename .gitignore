@@ -1,0 +1,16 @@
+# Build, tool, and large LibreLane run artifacts (excluded from GitHub per GUVI D54/D55)
+runs/
+sim/
+results/
+lib/
+.tmp_lib/
+*.vcd
+*.out
+*.dot
+*.svg.new
+__pycache__/
+scripts/asm8
+scripts/signoff_summary
+
+# Keep compact verified simulation waveform snapshot
+!saved_waves/tb_risc8_uart.vcd

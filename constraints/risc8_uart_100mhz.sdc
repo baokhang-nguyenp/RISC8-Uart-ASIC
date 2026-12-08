@@ -1,0 +1,8 @@
+create_clock -name clk -period 10.0 [get_ports clk]
+set_clock_uncertainty 0.25 [get_clocks clk]
+set_clock_transition 0.15 [get_clocks clk]
+set_input_delay 2.0 -clock clk [get_ports {rst_n uart_rx}]
+set_output_delay 2.0 -clock clk [get_ports {uart_tx halted}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin Y [get_ports {rst_n uart_rx}]
+set_load 0.0334 [all_outputs]
+set_max_fanout 10 [current_design]

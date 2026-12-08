@@ -1,0 +1,23 @@
+
+Signoff summary for runs/RUN_2026-11-20_05-18-45  (timing at 'tt' corners)
+--------------------------------------------------------------
+Setup worst slack (ns)            0.238   target >= 0      PASS
+Setup TNS (ns)                    0.000   target = 0       PASS
+Hold worst slack (ns)             0.329   target >= 0      PASS
+Hold TNS (ns)                     0.000   target = 0       PASS
+Clock skew, real (ns)             0.033   target <= 0.100  PASS
+Routing DRC errors                0.000   target = 0       PASS
+Magic DRC errors                  0.000   target = 0       PASS
+KLayout DRC errors                0.000   target = 0       PASS
+LVS errors                        0.000   target = 0       PASS
+Antenna violating nets            0.000   target = 0       PASS
+--------------------------------------------------------------
+For information, 'ss' corners: setup WNS -4.120 ns, hold WNS 0.253 ns
+--------------------------------------------------------------
+Instances                          5128
+Core area (um^2)                37577.3
+Utilization                    0.830054
+Die box (um)               0.0 0.0 205.96 216.68
+--------------------------------------------------------------
+P4 SIGNOFF: ALL TARGETS MET
+GDSII: runs/RUN_2026-11-20_05-18-45/final/gds/risc8_uart_top.gds
